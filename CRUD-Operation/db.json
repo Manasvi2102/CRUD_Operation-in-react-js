@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "image": "https://randomuser.me/api/portraits/women/2.jpg",
+      "firstName": "Bhakti",
+      "lastName": "bhavsar",
+      "email": "bhakti@gmail.com",
+      "phone": "9635858263"
+    },
+    {
+      "id": 2,
+      "image": "https://randomuser.me/api/portraits/men/1.jpg",
+      "firstName": "Meet",
+      "lastName": "Patel",
+      "email": "meetpatel@gmail.com",
+      "phone": "9876543210"
+    },
+    {
+      "id": 3,
+      "image": "https://randomuser.me/api/portraits/men/3.jpg",
+      "firstName": "Rutu",
+      "lastName": "Solanki",
+      "email": "Rutu@gmail.com",
+      "phone": "5432198760"
+    },
+    {
+      "id": 4,
+      "image": "https://randomuser.me/api/portraits/women/4.jpg",
+      "firstName": "farhin",
+      "lastName": "Malek",
+      "email": "farhin@gmail.com",
+      "phone": "8765493210"
+    },
+    {
+      "id": 5,
+      "image": "https://randomuser.me/api/portraits/men/5.jpg",
+      "firstName": "Amit",
+      "lastName": "Shah",
+      "email": "amit.shah@example.com",
+      "phone": "9123456780"
+    },
+    {
+      "id": 6,
+      "image": "https://randomuser.me/api/portraits/women/6.jpg",
+      "firstName": "Nisha",
+      "lastName": "Patel",
+      "email": "nisha.patel@example.com",
+      "phone": "9988776655"
+    },
+    {
+      "id": 7,
+      "image": "https://randomuser.me/api/portraits/men/7.jpg",
+      "firstName": "Raj",
+      "lastName": "Kumar",
+      "email": "raj.kumar@example.com",
+      "phone": "9876501234"
+    }
+  ]
+}
